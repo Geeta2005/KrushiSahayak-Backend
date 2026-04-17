@@ -1,5 +1,5 @@
 {
-  "name": "farmrent-backend",
+  "name": "krushisahayak-backend",
   "version": "1.0.0",
   "description": "KrushiSahayak backend API with Node.js, Express, and MongoDB",
   "main": "server.js",
@@ -9,7 +9,7 @@
   },
   "keywords": [
     "mern",
-    "farmrent",
+    "krushisahayak",
     "equipment",
     "rental"
   ],
